@@ -1,0 +1,1416 @@
+{
+  "updated": "2026-10-26T09:48:02-04:00",
+  "goals": {
+    "regular": 8,
+    "professionals": 2
+  },
+  "tracks": {
+    "regular": {
+      "people": [
+        {
+          "handle": "lovepreet.singh.554667",
+          "name": "Lovepreet Singh",
+          "followed": "2026-10-10",
+          "accepted": "2026-10-13",
+          "texts": [
+            "2026-10-14",
+            "2026-10-21"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "tegbeer.dhillon",
+          "name": "Tegbeer Dhillon",
+          "followed": "2026-10-13",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sukhi.baidwan.37",
+          "name": "Sukhi Baidwan",
+          "followed": "2026-10-13",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "varinder.grover.7",
+          "name": "Varinder Grover",
+          "followed": "2026-10-13",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "pilotharry",
+          "name": "Harpreet Walia",
+          "followed": "2026-10-13",
+          "accepted": "2026-10-14",
+          "texts": [
+            "2026-10-15",
+            "2026-10-15",
+            "2026-10-15",
+            "2026-10-16",
+            "2026-10-16",
+            "2026-10-23"
+          ],
+          "chat": true,
+          "chatDate": "2026-10-15"
+        },
+        {
+          "handle": "narinder.walia.750",
+          "name": "Narinder Walia",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "amarjit.matharu.7",
+          "name": "Amarjit Matharu",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jotvinder.sodhi",
+          "name": "Jotvinder Sodhi",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "uday.kalluri.5",
+          "name": "Uday Kalluri",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sahib98chahal",
+          "name": "Sahib Singh",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gursimran.brar.9862",
+          "name": "Gursimran Brar",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "arsh.chahal.969",
+          "name": "Arsh Chahal",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sunny.aujla.0015",
+          "name": "Gursimran Aujla",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "navraj.brar.505251",
+          "name": "Navraj Brar",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "saagar.singh.79",
+          "name": "Saagar Singh Padam",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "kjriyat",
+          "name": "Kuljit Riyat",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "rajeev.dhiman.315",
+          "name": "Rajeev Dhiman",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "baldip.dhillon",
+          "name": "Baldip Dhillon",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "anmoldeep.cheema.9",
+          "name": "Anmol Cheema",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "johalsukhjit",
+          "name": "Sukhjit Johal",
+          "followed": "2026-10-15",
+          "accepted": "2026-10-16",
+          "texts": [
+            "2026-10-17",
+            "2026-10-17",
+            "2026-10-17",
+            "2026-10-17",
+            "2026-10-17",
+            "2026-10-18"
+          ],
+          "chat": true,
+          "chatDate": "2026-10-17"
+        },
+        {
+          "handle": "shivtaj.zirvi",
+          "name": "Shivtaj Zirvi",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jivteshbedi",
+          "name": "Jivtesh Bedi",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "rajinder.jassal.75",
+          "name": "Rajinder Jassal",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "amarjit.bhogal.94",
+          "name": "Amarjit Bhogal",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "amrit.maan.3939",
+          "name": "Amrit Maan",
+          "followed": "2026-10-16",
+          "accepted": "2026-10-26",
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "rajeev.rampal.52",
+          "name": "Rajeev Rampal",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "ankush.jhatta",
+          "name": "Ankush Jhatta",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "kulwinder.badesha.161",
+          "name": "Kulwinder Badesha",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gurinder.kalsi.504127",
+          "name": "Gurinder Kalsi",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sarabjit.jaggi",
+          "name": "Sarabjit S Jaggi",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "honey.chahal.7330",
+          "name": "Harmanjeet Singh",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "kulwant.sandhu.3150",
+          "name": "Kulwant Sandhu",
+          "followed": "2026-10-17",
+          "accepted": "2026-10-18",
+          "texts": [
+            "2026-10-19",
+            "2026-10-26"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "mr.attitudic",
+          "name": "Anchit Arora",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "manpreet.singh.9083477",
+          "name": "Manpreet Singh",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "iqbalsingh.padda.817617",
+          "name": "Iqbalsingh Padda",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "pali.kurali",
+          "name": "Pali Kurali",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sukhmeet.singh.610465",
+          "name": "Sukhmeet Singh",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gurwinder.brar.3910",
+          "name": "Gurwinder Singh Sidhu Brar",
+          "followed": "2026-10-18",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "kamal.briar",
+          "name": "Kamal Briar",
+          "followed": "2026-10-18",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "rish.sharma1",
+          "name": "Rishabh Sharma",
+          "followed": "2026-10-18",
+          "accepted": "2026-10-23",
+          "texts": [
+            "2026-10-24",
+            "2026-10-24",
+            "2026-10-25"
+          ],
+          "chat": true,
+          "chatDate": "2026-10-24"
+        },
+        {
+          "handle": "gorav.duggal.2025",
+          "name": "Gorav Duggal",
+          "followed": "2026-10-18",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "simmer.sandhu.7",
+          "name": "Simmer Sandhu",
+          "followed": "2026-10-18",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gaurav.sahdev.9",
+          "name": "Gaurav Sahdev",
+          "followed": "2026-10-18",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "shubhneet.gulati",
+          "name": "Shubhneet Gulati",
+          "followed": "2026-10-19",
+          "accepted": "2026-10-25",
+          "texts": [
+            "2026-10-26"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "karminderbhatia",
+          "name": "Karminder Singh Bhatia",
+          "followed": "2026-10-19",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sidbhatia88",
+          "name": "Siddharth Bhatia",
+          "followed": "2026-10-19",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gaurav.khanna.9216",
+          "name": "Gaurav Khanna",
+          "followed": "2026-10-19",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "varun.bhatia.359",
+          "name": "Varun Bhatia",
+          "followed": "2026-10-19",
+          "accepted": "2026-10-25",
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sandeep.s.kanda",
+          "name": "Sandeep Singh Kanda",
+          "followed": "2026-10-19",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "manvir.hundal.7",
+          "name": "Manvir Hundal",
+          "followed": "2026-10-19",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jdhalla",
+          "name": "Jag Dhalla",
+          "followed": "2026-10-19",
+          "accepted": "2026-10-20",
+          "texts": [
+            "2026-10-21"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gpdda",
+          "name": "Abhishek Sharma",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "lovely.punny",
+          "name": "Lovepreet Singh Punny",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sourab.singh2",
+          "name": "Sourab Singh",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "taranpreet.singh.161",
+          "name": "Taranpreet Singh",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "vybhav.sharma",
+          "name": "Veb Sharma",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "navdeep.sandhu.1238",
+          "name": "Navdeep Sandhu",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "manjinder.singh.951125",
+          "name": "Manjinder Singh",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "anish.sharma.777",
+          "name": "Anish Sharma",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "tajwindder",
+          "name": "Tajwindder Singh",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "simerjeet.singh.95",
+          "name": "Simerjeet Singh",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sukhchain.singh.1422",
+          "name": "Sukhchain Singh",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "arsh.sandhu1",
+          "name": "Sandhu Singh Arshdeep",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sartajsingh.gill.5",
+          "name": "Sartaj Singh Gill",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "daljeet.singh.13620",
+          "name": "Daljeet Singh",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gurpreetsingh.thethi.3",
+          "name": "Gurpreet Singh Thethi",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sanju.sachdeva.942",
+          "name": "Jashandeep Singh Sachdeva",
+          "followed": "2026-10-21",
+          "accepted": "2026-10-21",
+          "texts": [
+            "2026-10-23"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "harmanpreetsingh.malhi",
+          "name": "Harmanpreet Singh Malhi",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jeet.singh.886720",
+          "name": "Harvinder Singh",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "harsimran.anand.10",
+          "name": "Harsimran Singh Anand",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jpsingh88",
+          "name": "Jaspreet Singh",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "shivamsharma0805",
+          "name": "Shivam Sharma",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sahibdeep08",
+          "name": "Sahibdeep Singh",
+          "followed": "2026-10-22",
+          "accepted": "2026-10-22",
+          "texts": [
+            "2026-10-24"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "joban99",
+          "name": "Joban Singh",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "imanpreets09",
+          "name": "Manpreet Singh",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "deekshith.reddy.543",
+          "name": "Deekshith Reddy",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sreddy06",
+          "name": "Shabareesh Reddy",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "shah.abhi",
+          "name": "Abhi Shah",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "tarun.kumar.926341",
+          "name": "Tarun Kumar",
+          "followed": "2026-10-23",
+          "accepted": "2026-10-24",
+          "texts": [],
+          "chat": false,
+          "chatDate": null,
+          "removed": "2026-10-25",
+          "note": "Unfriended Oct 25 after failing pre-opener check. Never send an opener or any message."
+        },
+        {
+          "handle": "musicaholicharry",
+          "name": "Harjot Singh",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "saikrishna.iyer",
+          "name": "Saikrishna Iyer",
+          "followed": "2026-10-23",
+          "accepted": "2026-10-24",
+          "texts": [],
+          "chat": false,
+          "chatDate": null,
+          "removed": "2026-10-25",
+          "note": "Unfriended Oct 25 after failing pre-opener check. Never send an opener or any message."
+        },
+        {
+          "handle": "bhatiaabhay",
+          "name": "Abhay Bhatia",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "manthan.patel.94",
+          "name": "Manthan Patel",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jaspreet.singh.43683",
+          "name": "Jaspreet Singh",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "preet.sodhi.988",
+          "name": "PushPreet Sodhi",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sukhpreet.singh.35110418",
+          "name": "Sukhpreet Singh",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gurbhej.gill.984",
+          "name": "Gurbhej Gill",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gpsinghnit",
+          "name": "Gurpreet Singh",
+          "followed": "2026-10-24",
+          "accepted": "2026-10-26",
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jonty.kapdi",
+          "name": "Jonty Kapadi",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "anurag9009",
+          "name": "Anurag Sharma",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "mndrsharma",
+          "name": "Minder Sharma",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "rahul.joshi.165470",
+          "name": "Rahul Joshi",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "vikramjeet19",
+          "name": "Vikramjeet Singh",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "loveraj.sidhu.31",
+          "name": "Loveraj Sidhu",
+          "followed": "2026-10-25",
+          "accepted": "2026-10-25",
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "kabir.singh.543",
+          "name": "Kabir Singh",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "mihirjj",
+          "name": "Mihir Joshi",
+          "followed": "2026-10-25",
+          "accepted": "2026-10-26",
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gurpreet.pandher.351",
+          "name": "Gurpreet Pandher",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "vikram.jhatta",
+          "name": "Vikram Jhatta",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "love.randhawa.256503",
+          "name": "Love Randhawa",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        }
+      ],
+      "prospects": [
+        {
+          "handle": "johalsukhjit",
+          "name": "Sukhjit Johal",
+          "date": "2026-10-18",
+          "note": "Brampton 25+ yrs, civil eng turned freelance IT/database. Said life here feels like a fight for survival, 9 to 5, mortgages, kids education. Side-income question sent Oct 18 6:44 PM. He replied Oct 18 7:03 PM (content, never chased money, missed US chances) and asked what exactly you're doing now. I replied Oct 20 1:55 PM (his story, 5 offices, invite to discuss); now waiting on Sukhjit's reply."
+        }
+      ],
+      "days": {
+        "2026-10-10": {
+          "follows": 1,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-13": {
+          "follows": 4,
+          "accepted": 1,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-14": {
+          "follows": 8,
+          "accepted": 1,
+          "texts": 1,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-15": {
+          "follows": 8,
+          "accepted": 0,
+          "texts": 3,
+          "chats": 1,
+          "flagged": 0
+        },
+        "2026-10-16": {
+          "follows": 8,
+          "accepted": 1,
+          "texts": 2,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-17": {
+          "follows": 8,
+          "accepted": 0,
+          "texts": 5,
+          "chats": 1,
+          "flagged": 0
+        },
+        "2026-10-18": {
+          "follows": 6,
+          "accepted": 1,
+          "texts": 1,
+          "chats": 0,
+          "flagged": 1
+        },
+        "2026-10-19": {
+          "follows": 8,
+          "accepted": 0,
+          "texts": 1,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-20": {
+          "follows": 8,
+          "accepted": 1,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-21": {
+          "follows": 8,
+          "accepted": 1,
+          "texts": 2,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-22": {
+          "follows": 8,
+          "accepted": 1,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-23": {
+          "follows": 8,
+          "accepted": 1,
+          "texts": 2,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-24": {
+          "follows": 8,
+          "accepted": 2,
+          "texts": 3,
+          "chats": 1,
+          "flagged": 0
+        },
+        "2026-10-25": {
+          "follows": 8,
+          "accepted": 3,
+          "texts": 1,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-26": {
+          "follows": 0,
+          "accepted": 3,
+          "texts": 2,
+          "chats": 0,
+          "flagged": 0
+        }
+      }
+    },
+    "professionals": {
+      "people": [
+        {
+          "handle": "damansinghrealtorr",
+          "name": "Daman Singh",
+          "followed": "2026-10-10",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gary.sidhu.56",
+          "name": "Gary Sidhu",
+          "followed": "2026-10-10",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "sukhwinder.canth",
+          "name": "Sukhwinder Canth",
+          "followed": "2026-10-13",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "parminder.kharaud",
+          "name": "Peter Kharaud",
+          "followed": "2026-10-13",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "shamsher.manku",
+          "name": "Shamsher Manku",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "drjindal77",
+          "name": "Ashwani Jindal",
+          "followed": "2026-10-14",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "chadhajatinder",
+          "name": "Jatinder Singh Chadha",
+          "followed": "2026-10-15",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "hargy.randhawa",
+          "name": "Hargy Randhawa",
+          "followed": "2026-10-15",
+          "accepted": "2026-10-19",
+          "texts": [
+            "2026-10-20"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "shawn.sehgal.9",
+          "name": "Shawn Sehgal",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "navneetsingh.bhasin",
+          "name": "Navneet Singh Bhasin",
+          "followed": "2026-10-16",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "amardeep.singh.777701",
+          "name": "Amardeep Singh",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "prabhj.singh.71",
+          "name": "Prabh J Singh",
+          "followed": "2026-10-17",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "satindar",
+          "name": "Satindar Gill",
+          "followed": "2026-10-18",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "joravar.kahlon",
+          "name": "Joravar Singh Kahlon",
+          "followed": "2026-10-18",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "100011074300406",
+          "name": "Harsh Garcha",
+          "followed": "2026-10-19",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "parsh.dhaliwal",
+          "name": "Parsh Dhaliwal",
+          "followed": "2026-10-19",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jaspreet.singh.547",
+          "name": "Jaspreet Singh",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "caprabjeet.singh",
+          "name": "Prabjeet Singh",
+          "followed": "2026-10-20",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "1183176277",
+          "name": "Hemant Sharma",
+          "followed": "2026-10-21",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jagbir.sidhu.71",
+          "name": "Jag Sidhu",
+          "followed": "2026-10-21",
+          "accepted": "2026-10-21",
+          "texts": [
+            "2026-10-23"
+          ],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "ravinder.joga",
+          "name": "Ravinder Joga Chahal",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "jatinderjeet.bassi",
+          "name": "Jatinderjeet Bassi",
+          "followed": "2026-10-22",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "manmeet.singh.7758",
+          "name": "Manmeet Singh",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "singh.babbal",
+          "name": "Gurpreet Singh",
+          "followed": "2026-10-23",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "harmanjot.singh.7587",
+          "name": "Harmanjot Singh",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "gagandeep.singh.991509",
+          "name": "Gagandeep Singh",
+          "followed": "2026-10-24",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "iqbalbheora",
+          "name": "Iqbal Singh",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        },
+        {
+          "handle": "100080024603279",
+          "name": "Khush Sidhu",
+          "followed": "2026-10-25",
+          "accepted": null,
+          "texts": [],
+          "chat": false,
+          "chatDate": null
+        }
+      ],
+      "prospects": [],
+      "days": {
+        "2026-10-10": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-13": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-14": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-15": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-16": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-17": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-18": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-19": {
+          "follows": 2,
+          "accepted": 1,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-20": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 1,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-21": {
+          "follows": 2,
+          "accepted": 1,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-22": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-23": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 1,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-24": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        },
+        "2026-10-25": {
+          "follows": 2,
+          "accepted": 0,
+          "texts": 0,
+          "chats": 0,
+          "flagged": 0
+        }
+      }
+    }
+  }
+}
